@@ -1,0 +1,21 @@
+site_name: protegerna
+theme:
+  name: readthedocs
+nav:
+  - Home: index.md
+  - Installation: Installation.md
+  - Data access & references: Data-Access-and-Reference-Files.md
+  - Cohort preparation: Cohort-Preparation.md
+  - bio.tools landscape: Objective-1-Biotools-Landscape.md
+  - Structural variants: Objective-2-Structural-Variants.md
+  - Design logic: SV-Workflow-Design-Logic.md
+  - Proteogenomic database: Objective-3-Proteogenomic-Database.md
+    - Design logic: Proteogenomic-Database-Design-Logic.md
+    - nf-core/protegerna: nf-core-protegerna-Pipeline.md
+  - Multi-omics integration: Objective-4-Multi-Omics-Integration.md
+    - Design logic: Integration-Design-Logic.md
+  - Literature & method justification: Literature-and-Method-Justification.md
+  - Software and versions: Software-and-Versions.md
+  - Reproducibility: Reproducibility.md
+  - Troubleshooting & FAQ: Troubleshooting-and-FAQ.md
+  - Wiki maintenance: Wiki-Maintenance.md
