@@ -1,5 +1,7 @@
 <h1 align="center">protegerna</h1>
 
+<a href="https://doi.org/10.5281/zenodo.24711125"><img src="https://zenodo.org/badge/github/691434797.svg" alt="DOI"></a>
+
 <p align="center">
   <b>Advancing Gene Function and Disease Mechanism Insight through a Containerised Multi-Omics Integration Tool</b><br>
   <i>Code for the PhD dissertation of Kimberly Christine Coetzer, Stellenbosch University</i>
@@ -90,3 +92,7 @@ This work uses controlled-access whole-genome sequencing, RNA-seq and DIA proteo
 
 If you use code from this repository, please cite the dissertation (citation to follow on submission) and the tools and resources
 named in each objective README.
+
+In the meantime, cite the code as follows:
+
+Kimberly Coetzer. (2026). Kimmiecc19/protegerna: v1.0.0-phd (Version v1.0.0-phd) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.24711126
