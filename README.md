@@ -1,11 +1,15 @@
 <h1 align="center">protegerna</h1>
 
-<a href="https://doi.org/10.5281/zenodo.24711125"><img src="https://zenodo.org/badge/github/691434797.svg" alt="DOI"></a>
-
 <p align="center">
   <b>Advancing Gene Function and Disease Mechanism Insight through a Containerised Multi-Omics Integration Tool</b><br>
   <i>Code for the PhD dissertation of Kimberly Christine Coetzer, Stellenbosch University</i>
 </p>
+
+---
+
+<a href="https://doi.org/10.5281/zenodo.24711125"><img src="https://zenodo.org/badge/github/691434797.svg" alt="DOI"></a>
+
+[![shell-pet badge for Kimmiecc19/protegerna](https://shell-pet.vercel.app/api/pet/Kimmiecc19/protegerna.svg?layout=wide&theme=light)](https://github.com/Kimmiecc19/protegerna)
 
 ---
 
