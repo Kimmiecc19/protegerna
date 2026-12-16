@@ -1,4 +1,4 @@
-# nf-core/protegerna (Nextflow implementation of Objective Three)
+# protegerna (Nextflow implementation of Objective Three)
 
 **Objective:** package the proteogenomic database workflow of Objective Three as an nf-core-style Nextflow DSL2 pipeline.
 
